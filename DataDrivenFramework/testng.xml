@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+  <test thread-count="5" name="beforetest_beforemethod">
+    <classes>
+      <class name="basics.beforetest_beforemethod"/>
+      <methods>
+      <include name="login"/>
+      <include name="homepage"/>
+      </methods>
+    </classes>
+  </test> <!-- beforetest_beforemethod -->
+</suite> <!-- Suite -->
